@@ -1,0 +1,64 @@
+body {
+  font-family: "Comic Sans MS", "Courier New", monospace;
+  background: linear-gradient(135deg, #ffcccc, #ccffcc, #ccccff, #ffccff);
+  margin: 0;
+  padding: 0;
+}
+.container {
+  max-width: 850px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+h1, h2 {
+  font-family: "Courier New", monospace;
+}
+h1 {
+  text-align: center;
+}
+nav {
+  text-align: center;
+  margin-bottom: 20px;
+}
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  color: #e74c3c;
+}
+nav a:hover {
+  text-decoration: underline dotted;
+  color: #c0392b;
+}
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-family: inherit;
+}
+button {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: inherit;
+}
+button:hover {
+  background: #c0392b;
+}
+.icons {
+  margin-top: 30px;
+  text-align: center;
+}
+.icons a {
+  margin: 0 10px;
+  text-decoration: none;
+  font-size: 30px;
+  color: #e74c3c;
+}
